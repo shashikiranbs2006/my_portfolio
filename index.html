@@ -250,6 +250,12 @@
     color: var(--text-primary);
     letter-spacing: -0.01em;
   }
+  .project-meta {
+    font-family: var(--mono);
+    font-size: 11px;
+    color: var(--text-tertiary);
+    margin-top: 4px;
+  }
   .project-links { display: flex; gap: 8px; flex-shrink: 0; }
   .project-link {
     display: inline-flex; align-items: center; gap: 5px;
@@ -522,22 +528,26 @@
         </div>
       </div>
 
-      <!-- Yoru Chatbot -->
+      <!-- EduRAG -->
       <div class="project-card">
         <div class="project-header">
-          <h3 class="project-title">Yoru — AI Chatbot</h3>
-          <div class="project-links">
-            <a href="https://github.com/shashikiranbs2006/yoru_chatbot" target="_blank" rel="noopener" class="project-link">
-              <svg width="11" height="11" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
-              GitHub
-            </a>
+          <div>
+            <h3 class="project-title">EduRAG — Student Knowledge Assistant</h3>
+            <p class="project-meta">Jan 2025 – Present</p>
           </div>
         </div>
-        <p class="project-desc">An LLM-powered conversational AI chatbot built from scratch with a clean chat interface and context-aware responses.</p>
+        <p class="project-desc">A production-ready Retrieval-Augmented Generation assistant that lets students query 500+ pages of course material through natural language, with sub-2-second response times.</p>
+        <ul class="project-highlights">
+          <li>Engineered a production-ready RAG pipeline over 500+ pages of course material using LangChain + Gemini/Groq LLMs with a Dockerized ChromaDB vector store; answers returned in under 2 seconds</li>
+          <li>Built an interactive question-bank UI with 20+ clickable prompt chips routing queries to the RAG model with graceful out-of-scope fallbacks</li>
+          <li>Designed prompt engineering strategies for academic accuracy, reducing hallucinated responses across subject-specific queries</li>
+        </ul>
         <div class="project-stack">
           <span class="stack-tag">Python</span>
-          <span class="stack-tag">LLM</span>
-          <span class="stack-tag">NLP</span>
+          <span class="stack-tag">LangChain</span>
+          <span class="stack-tag">Gemini API</span>
+          <span class="stack-tag">ChromaDB</span>
+          <span class="stack-tag">Docker</span>
         </div>
       </div>
 
